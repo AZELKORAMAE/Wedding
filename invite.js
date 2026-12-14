@@ -195,7 +195,7 @@ $('form').onsubmit=e=>{
   const guest=$('#guest').value.trim()
   if(!guest){$('#guest').focus();return}
   const reply=$('#answer').value==='yes'?'I’m delighted to join you':'I’m sorry I won’t be able to join you'
-  $('textarea').value='Dear Wissal and Lune, thank you for inviting me! '+reply+' on 27 July 2027. — '+guest
+  $('textarea').value='Dear Ayoub and Sara, thank you for inviting me! '+reply+' on 27 July 2027. — '+guest
   $('form').hidden=true
   $('#response').hidden=false
   $('#send').focus()

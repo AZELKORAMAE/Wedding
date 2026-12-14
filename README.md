@@ -1,6 +1,6 @@
 # Wedding
 
-Wissal and Lune’s wedding invitation for 27 July 2027 in London.
+Ayoub and Sara’s wedding invitation for 27 July 2027 in London.
 
 Open `index.html` in a browser or serve the repository root with a static web server. No build step is required.
 
